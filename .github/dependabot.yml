@@ -5,8 +5,38 @@ updates:
     schedule:
       interval: weekly
     groups:
-      minor-and-patch:
+      build-tooling:
+        patterns:
+          - vite
+          - rolldown
+          - "@vitejs/*"
+          - "@tailwindcss/*"
+          - tailwindcss
+          - typescript
+          - oxlint
+          - "@playwright/test"
+          - playwright
+          - shadcn
         update-types: [minor, patch]
+      three-d:
+        patterns: [three, "@react-three/*", "@types/three"]
+        update-types: [minor, patch]
+      server-core:
+        patterns:
+          - mongoose
+          - "@apollo/*"
+          - "@as-integrations/*"
+          - graphql
+          - express
+          - express-rate-limit
+          - helmet
+          - jsonwebtoken
+          - bcryptjs
+        update-types: [minor, patch]
+      patch:
+        update-types: [patch]
+      minor:
+        update-types: [minor]
 
   - package-ecosystem: github-actions
     directory: /
