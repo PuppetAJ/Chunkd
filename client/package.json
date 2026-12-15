@@ -22,7 +22,7 @@
     "cn": "^0.5.2",
     "graphql": "^17.1.0",
     "jwt-decode": "^4.0.0",
-    "lucide-react": "^1.90.0",
+    "lucide-react": "^1.91.0",
     "radix-ui": "^1.8.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
