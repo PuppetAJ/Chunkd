@@ -17,7 +17,7 @@
     "test": "node --test --import ./src/test/env.ts 'src/**/*.test.ts'"
   },
   "dependencies": {
-    "@apollo/server": "^5.5.1",
+    "@apollo/server": "^6.0.0",
     "@as-integrations/express5": "^1.1.2",
     "bcryptjs": "^3.0.3",
     "compression": "^1.8.2",
