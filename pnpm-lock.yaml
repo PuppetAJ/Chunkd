@@ -158,8 +158,8 @@ importers:
         specifier: ^9.0.3
         version: 9.0.3
       mongoose:
-        specifier: ^9.13.4
-        version: 9.13.4(socks@2.8.11)
+        specifier: ^9.13.6
+        version: 9.13.6(socks@2.8.11)
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -2874,8 +2874,8 @@ packages:
       socks:
         optional: true
 
-  mongoose@9.13.4:
-    resolution: {integrity: sha512-i7SGOvBc6eFxO/aDwNH8LpxFDXqcYPsmcQYuZ65xvYW2n5HILHGjj9HRICzqa5S7eHN3aPdmY1dDP3feGMHGdw==}
+  mongoose@9.13.6:
+    resolution: {integrity: sha512-rvMnIP0Vrt17B+9HebV2SBI0KefT/3jlQpwIe5MDSWdVkpyKvS6eMWt+YA4bGdiYJYGVCR6ja/vDd9Udj0wE9w==}
     engines: {node: '>=20.19.0'}
 
   mpath@0.9.0:
@@ -6210,7 +6210,7 @@ snapshots:
     optionalDependencies:
       socks: 2.8.11
 
-  mongoose@9.13.4(socks@2.8.11):
+  mongoose@9.13.6(socks@2.8.11):
     dependencies:
       '@standard-schema/spec': 1.1.0
       kareem: 3.4.1
