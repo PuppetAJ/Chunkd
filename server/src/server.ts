@@ -101,8 +101,9 @@ async function start(): Promise<void> {
     });
   }
 
-  app.listen(env.PORT, () => {
-    console.log(`API ready at http://localhost:${env.PORT}/graphql`);
+  const listenHost = isProduction ? undefined : "127.0.0.1";
+  app.listen({ port: env.PORT, host: listenHost }, () => {
+    console.log(`API ready at http://${listenHost ?? "localhost"}:${env.PORT}/graphql`);
   });
 }
 
